@@ -1,37 +1,36 @@
 import React, { useState } from "react";
 import Users from "../assets/Landing-Img/users.png";
+import FeedbackImg from "../assets/Landing-Img/Preview/feedback.png";
+
 
 const faqData = [
   {
-    question: "I’ve got older Mac. Is THAISEVA compatible with it?",
+    question:
+      "Is your tour company authorized to operate under TOUR AND TRAVEL BUSINESS?",
     answer: [
-      "1. Identify the version of the operating system on your Mac.",
-      "2. Check the version against THAISEVA's compatibility list.",
-      "3. Verify if your hardware specifications meet the minimum requirements of THAISEVA.",
+      "Yes, our tour company is fully licensed and registered under the required government regulations for the tour and travel business.",
+      "We ensure compliance with all legal and safety standards.",
     ],
   },
   {
-    question: "What are the requirements for using THAISEVA?",
+    question: "Can I book tours directly through the app?",
     answer: [
-      "1. Operating System: THAISEVA requires a certain version of macOS or Windows.",
-      "2. Processor: A minimum speed and type of CPU is necessary to run THAISEVA.",
-      "3. Memory: THAISEVA needs a specified amount of RAM to function properly.",
+      "Absolutely! You can browse, customize, and book tours directly through the Thaiseva app.",
+      "Our platform is user-friendly and offers real-time availability and secure payments.",
     ],
   },
   {
-    question: "How does THAISEVA handle my privacy?",
+    question: "Do you provide custom travel packages?",
     answer: [
-      "1. Encrypts data.",
-      "2. Details in their privacy policy.",
-      "3. Complies with laws.",
+      "Yes, we specialize in creating tailor-made travel packages based on your preferences, dates, and budget.",
+      "Our team works with local partners to give you the best experience possible.",
     ],
   },
   {
-    question: "What is THAISEVA privacy policy?",
+    question: "Do I need to create an account to use the app?",
     answer: [
-      "1. Website: Check THAISEVA's website for a privacy policy link.",
-      "2. Support: Reach out to their customer support for information.",
-      "3. Documentation: Look through any provided product documentation.",
+      "Creating an account is recommended for booking and managing your tours efficiently.",
+      "However, you can explore some features without an account.",
     ],
   },
 ];
@@ -48,52 +47,75 @@ const User = () => {
       {/* Heading */}
       <div className="text-center">
         <h2 className="text-3xl md:text-4xl font-bold text-black relative inline-block">
-          WHAT <span className="text-yellow-500">THAISEVA</span> USERS SAY
-          <i className="bi bi-dot text-yellow-500 text-5xl absolute -left-6 -top-2"></i>
+          WHAT{" "}
+          <span style={{ color: "rgba(255, 159, 43, 1)" }}>
+            THAISEVA
+          </span>{" "}
+          USERS SAY
+          <i
+            className="bi bi-dot text-5xl absolute -left-9 -top-4"
+            style={{ color: "rgba(255, 159, 43, 1)" }}
+          ></i>
         </h2>
-        <p className="mt-4 text-slate-600 max-w-2xl mx-auto">
-          Improving your small business's growth through THAISEVA app. It also helps to improve your customer service.
-        </p>
+
+        <p
+          className="mt-4 max-w-2xl mx-auto text-sm md:text-base font-medium text-center leading-relaxed"
+          style={{ color: "rgba(105, 105, 105, 0.83)" }}
+        >
+          Highly a recommended platform for business travelers to download the mobile app to make their life easier with more options while staying in Thailand.    </p>
       </div>
+
+      {/* Feedback Image Section */}
+      <div className="flex justify-center mt-10 px-4">
+        <img
+          src={FeedbackImg}
+          alt="User Feedback"
+          className="w-full max-w-4xl object-contain rounded-xl shadow-md"
+        />
+      </div>
+
 
       {/* Testimonials - You can leave these as-is */}
 
       {/* FAQ Section */}
       <div className="text-center mt-28 mb-10">
         <h2 className="text-3xl md:text-4xl font-semibold text-black relative inline-block">
-          <span className="text-yellow-500">FREQUENTLY </span>ASKED QUESTIONS
-          <i className="bi bi-dot text-yellow-500 text-5xl absolute -left-5 -top-4"></i>
+          <span style={{ color: "rgba(255, 159, 43, 1)" }}>FREQUENTLY </span>
+          ASKED QUESTION
+          <i
+            className="bi bi-dot text-5xl absolute -right-8 -top-4"
+            style={{ color: "rgba(255, 159, 43, 1)" }}
+          ></i>
         </h2>
-        <p className="mt-4 text-slate-600 max-w-2xl mx-auto">
-          Helping you navigate THAISEVA with confidence. Check out our most common support topics below.
+
+        <p
+          className="mt-4 max-w-2xl mx-auto text-sm md:text-base font-medium text-center leading-relaxed"
+          style={{ color: "rgba(105, 105, 105, 0.83)" }}
+        >
+          Those common questions that was asked by mostly of our clients
         </p>
       </div>
-
       {/* Accordion FAQ */}
-      <div className="max-w-4xl mx-auto px-6 md:px-0 space-y-4">
+      <div className="max-w-4xl mx-auto px-6 md:px-0 divide-y divide-gray-300">
         {faqData.map((faq, index) => (
-          <div
-            key={index}
-            className="border border-slate-300 rounded-xl transition duration-300 hover:shadow-lg bg-white"
-          >
+          <div key={index}>
             <button
-              className="w-full flex justify-between items-center px-6 py-4 text-left text-lg font-medium text-black focus:outline-none"
+              className="w-full flex justify-between items-center py-4 text-left text-lg font-medium text-black focus:outline-none"
               onClick={() => toggleFAQ(index)}
               aria-expanded={openIndex === index}
             >
               <span>{faq.question}</span>
               <i
-                className={`bi ${
-                  openIndex === index ? "bi-chevron-up rotate-180" : "bi-chevron-down"
-                } text-2xl text-yellow-500 transition-transform duration-300`}
+                className={`bi ${openIndex === index ? "bi-chevron-up rotate-180" : "bi-chevron-down"
+                  } text-2xl text-black transition-transform duration-300`}
               ></i>
             </button>
+
             <div
-              className={`px-6 overflow-hidden transition-all duration-500 ease-in-out ${
-                openIndex === index ? "max-h-96 py-2" : "max-h-0"
-              }`}
+              className={`overflow-hidden transition-all duration-500 ease-in-out ${openIndex === index ? "max-h-96 pb-4" : "max-h-0"
+                }`}
             >
-              <ul className="text-slate-600 list-disc pl-5 space-y-2">
+              <ul className="text-gray-700 list-disc pl-6 pr-2 space-y-2">
                 {faq.answer.map((line, idx) => (
                   <li key={idx} className="text-base">
                     {line}
@@ -104,6 +126,7 @@ const User = () => {
           </div>
         ))}
       </div>
+
     </div>
   );
 };

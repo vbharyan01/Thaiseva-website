@@ -11,23 +11,20 @@ const About = () => {
     <div className="aboutImg min-h-screen w-full">
       <div className="bg-slate-950 bg-opacity-90 text-white">
         <Navbar />
-        <div className="flex flex-col items-center justify-center text-center py-32 px-6 md:px-12 lg:px-20">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            <span className="text-yellow-500">ABOUT</span> US
+        <div className="flex flex-col items-center justify-center text-center py-24 px-4 sm:px-6 md:px-12 lg:px-20">
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4 relative">
+            <span style={{ color: "rgba(255, 159, 43, 1)" }}>ABOUT</span>{" "}
+            <span className="text-white relative inline-block">
+              US
+              <i className="bi bi-dot text-orange-500 text-5xl absolute -top-7 -right-5"></i>
+            </span>
           </h1>
 
-          <div className="h-2 w-12 rounded-full bg-yellow-500 mb-6"></div>
 
-          <p className="max-w-2xl text-base md:text-lg italic mb-8">
-            Improving your small business's growth through the THAISEVA app. It also helps improve your customer service.
+
+          <p className="max-w-2xl text-sm sm:text-base md:text-lg italic uppercase text-gray-400 mb-8">
+            WE ARE A THAI LAND TOUR COMPANY , AUTHORIZED UNDER TOURISM AUTHORITY OF THAILAND - WE ARE NOT LIMITED TO TOUR SERVICES ONLY BUT ALSO A RELIABLE PLATFORM TO PROVIDE YOU WITH THE SERVICES TO MAKE YOUR TRAVEL EASIER.
           </p>
-
-          <div className="space-x-4 text-base md:text-lg font-semibold">
-            <Link to="/" className="text-yellow-500 hover:underline">
-              Home
-            </Link>
-            <span className="text-white">/ About</span>
-          </div>
         </div>
       </div>
 

@@ -23,17 +23,17 @@ const Contact = () => {
 
             <div className="grid grid-cols-12 mt-20 text-xl">
               <div className="col-span-12 md:col-span-6 lg:col-span-4">
-                <i className="bi text-4xl text-yellow-500 pb-4 bi-telephone-outbound-fill"></i>
+                <i className="bi text-4xl text-white-500 pb-4 bi-telephone-outbound-fill"></i>
                 <p className="my-1 mt-4">+66 9689643354</p>
                 <p>+66 7036790005</p>
               </div>
               <div className="col-span-12 md:col-span-6 lg:col-span-4 md:border-s-2 lg:border-e-2 md:my-0 my-16">
-                <i className="bi text-4xl text-yellow-500 bi-geo-alt-fill"></i>
-                <p className="my-1 mt-4">Bang Lamung District,</p>
-                <p>Chon Buri 20150, Thailand</p>
+                <i className="bi text-4xl text-white-500 bi-geo-alt-fill"></i>
+                <p className="my-1 mt-4">88/99 , Omni Building ,  Sukhumvit 4, , Klong Toey,  Bangkok 10120, Thailand </p>
+               
               </div>
               <div className="col-span-12 md:col-span-6 md:col-start-4 md:mt-20 lg:mt-0 sm:col-span-8 sm:col-start-3 lg:col-span-4">
-                <i className="bi text-4xl text-yellow-500 bi-envelope-at-fill"></i>
+                <i className="bi text-4xl text-white-500 bi-envelope-at-fill"></i>
                 <p className="my-1 mt-5">thaiseva@gmail.com</p>
               </div>
             </div>
@@ -48,7 +48,7 @@ const Contact = () => {
             WE CAN HELP YOU
           </p>
           <div className="flex justify-center mt-3">
-            <div className="h-[2px] bg-yellow-500 w-[20rem]"></div>
+            <div className="h-[2px] bg-orange-500 w-[20rem]"></div>
           </div>
         </div>
 

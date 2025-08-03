@@ -8,8 +8,8 @@ import img4 from "../assets/Landing-Img/guide/img-4.png";
 const guideData = [
   {
     number: "01",
-    title: "Local Assistance",
-    desc: "Boost your small business with hands-on local support, giving you a reliable edge in customer service and community reach.",
+    title: "Local Assistance Agents",
+    desc: "Our Local Assistance is your personal concierge in Thailand. Whether you are facing an unexpected challenge or a resident needing help with everyday life, instantly connect with vetted professionals to assist you with services for your business , for your local ordering services Experience unparalleled convenience and get the support you need, precisely when you need it. We empower you with trusted, on-demand local support.",
     img: img1,
     bgClass: "guideBackImg1",
     reverse: false,
@@ -18,7 +18,7 @@ const guideData = [
   {
     number: "02",
     title: "Easy Food Ordering",
-    desc: "Simplify food delivery with a seamless interface, making orders faster and easier for both customers and staff.",
+    desc: "Experience the best of Thai & international cuisine with our app, making food ordering and restarurant dining out effortless for everyone in Thailand. Business travelers and tourists can easily discover and order from a wide array of local restaurants, enjoying convenient delivery directly to their location, saving precious time. For residents, it's the simplest way to explore and enjoy local flavors. Our restaurant partners gain a powerful platform to promote their unique dishes and manage their sales through a dedicated portal, ensuring a thriving culinary connection for all.",
     img: img2,
     bgClass: "guideBackImg2",
     reverse: true,
@@ -27,7 +27,7 @@ const guideData = [
   {
     number: "03",
     title: "Fast Room Booking",
-    desc: "Efficient and quick booking system ensures your guests find rooms with ease and minimal friction.",
+    desc: "Our mobile app simplifies finding your perfect stay in Thailand. Business travelers can effortlessly book accommodations tailored to their needs, while tourists and locals seeking stay can explore a wide variety of options.",
     img: img3,
     bgClass: "guideBackImg3",
     reverse: false,
@@ -35,8 +35,8 @@ const guideData = [
   },
   {
     number: "04",
-    title: "Car Booking with Best Sightseeing Packages",
-    desc: "Provide tourists with a complete experience through smart car bookings and curated sightseeing plans.",
+    title: "Transportation booking with sightseeing packages",
+    desc: "Our app provides seamless transportation solutions across Thailand, including convenient pick-up/drop-off services and curated sightseeing tours to enhance your exploration. Business travelers and tourists can easily arrange reliable transport, while local residents benefit from efficient options for daily commutes or special outings. For those preferring to drive themselves, our unique feature offers guidance and assistance with the process of obtaining or verifying their local driving permits, making self-drive travel in Thailand significantly easier.",
     img: img4,
     bgClass: "guideBackImg4",
     reverse: true,
@@ -49,13 +49,21 @@ const Guide = () => {
     <div className="bg-white pt-10">
       {/* Header */}
       <div className="text-center items-center pt-10 pb-6" data-aos="fade-up">
-        <p className="md:text-4xl text-3xl font-semibold tracking-wide">
-          <i className="bi text-yellow-500 bi-dot text-5xl"></i>
-          GET YOUR BEST GUIDE, <span className="text-yellow-500">THAISEVA</span>
+        <p className="text-3xl md:text-4xl font-bold tracking-wide text-black leading-tight flex flex-col items-center">
+          <span className="relative inline-block">
+            <i className="bi bi-dot text-[3.8rem] text-[#FF8C00] absolute -top-6 left-[-8%]"></i>
+            GET YOUR BEST COMPANION
+          </span>
+          <span className="mt-2">THAISEVA PLATFORM</span>
         </p>
-        <div className="flex justify-center">
-          <p className="mt-4 text-slate-600 lg:w-[40%] md:w-[60%] text-base leading-relaxed">
-            Helping your small business thrive with THAISEVA’s all-in-one platform for customer service and operational ease.
+
+        {/* Updated Style with consistent font and gray background */}
+        <div className="flex justify-center mt-6 px-4">
+          <p
+            className="font-medium text-sm sm:text-base md:text-base leading-relaxed px-10 py-3 rounded-md md:max-w-[700px] lg:max-w-[750px] text-center"
+            style={{ color: "rgba(105, 105, 105, 0.83)" }}
+          >
+            Our platform has been designed to assist our clients with the immediate response for their services and each activity is being monitored closely to ensure a quality of service.
           </p>
         </div>
       </div>

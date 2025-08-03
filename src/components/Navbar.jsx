@@ -1,7 +1,6 @@
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import Img1 from "../assets/Landing-Img/Group-logo.png";
 import { Link } from "react-router-dom";
+import Logo from "../assets/Landing-Img/Home/logo.png";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -14,91 +13,71 @@ const Navbar = () => {
   ];
 
   return (
-    <>
-      <motion.div
-        className="flex p-6 items-center justify-between w-full h-20 z-50 backdrop-blur-md bg-black/30 shadow-lg relative"
-        initial={{ y: -100, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: "easeOut" }}
-      >
+    <nav className="w-full bg-transparent z-50">
+      <div className="w-full px-6 py-3 flex items-center justify-between">
         {/* Logo */}
-        <div className="flex items-center space-x-2">
-          <img src={Img1} className="h-auto w-12" alt="Thaiseva logo" />
-          <span className="text-3xl font-semibold text-white">
-            Thai<span className="text-yellow-400">seva</span>
-          </span>
-        </div>
+        <Link to="/" className="flex items-center justify-start">
+          <img
+            src={Logo}
+            alt="Thaiseva Logo"
+            className="h-[100px] w-auto object-contain"
+          />
+        </Link>
 
-        {/* Desktop Nav */}
-        <div className="space-x-8 text-lg text-white hidden lg:flex">
-          {menuItems.map((item, idx) => (
-            <motion.div
-              key={idx}
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              transition={{ type: "spring", stiffness: 300 }}
-            >
+        {/* Desktop Menu */}
+        <ul className="hidden lg:flex gap-8 items-center text-base font-medium text-white">
+          {menuItems.map((item, index) => (
+            <li key={index}>
               <Link
                 to={item.path}
-                className="hover:text-yellow-400 transition-all duration-300 font-medium"
+                className="hover:text-yellow-400 transition duration-200"
               >
                 {item.label}
               </Link>
-            </motion.div>
+            </li>
           ))}
-
-          <motion.div whileHover={{ scale: 1.05 }}>
+          <li>
             <Link
               to="/get-app"
-              className="bg-yellow-400 hover:bg-yellow-300 focus:ring-2 text-black focus:ring-yellow-300 font-semibold rounded-full px-3 py-1.5 text-sm md:text-base text-center inline-flex items-center transition-all duration-300"
+              className="bg-yellow-400 hover:bg-yellow-300 text-black font-semibold rounded-full px-5 py-2 transition-all duration-300"
             >
               Get App
             </Link>
-          </motion.div>
-        </div>
+          </li>
+        </ul>
 
-        {/* Hamburger Icon */}
-        <div
-          className="lg:hidden block cursor-pointer"
+        {/* Mobile Hamburger Icon */}
+        <button
           onClick={() => setIsOpen(!isOpen)}
+          className="lg:hidden text-3xl text-white focus:outline-none"
         >
-          <i className="bi bi-list text-4xl text-white hover:text-yellow-400 transition-all duration-300"></i>
-        </div>
+          <i className="bi bi-list"></i>
+        </button>
+      </div>
 
-        {/* Mobile Menu */}
-        <AnimatePresence>
-          {isOpen && (
-            <motion.div
-              className="absolute top-20 left-0 w-full bg-black/90 p-6 flex flex-col space-y-4 text-white text-center z-50 lg:hidden"
-              initial={{ y: -30, opacity: 0 }}
-              animate={{ y: 0, opacity: 1 }}
-              exit={{ y: -30, opacity: 0 }}
-              transition={{ duration: 0.3 }}
+      {/* Mobile Dropdown Menu */}
+      {isOpen && (
+        <div className="lg:hidden bg-black bg-opacity-90 px-6 py-4 space-y-4">
+          {menuItems.map((item, index) => (
+            <Link
+              key={index}
+              to={item.path}
+              onClick={() => setIsOpen(false)}
+              className="block text-white font-medium hover:text-yellow-400"
             >
-              {menuItems.map((item, idx) => (
-                <Link
-                  key={idx}
-                  to={item.path}
-                  className="hover:text-yellow-400 transition-all duration-300 font-medium"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {item.label}
-                </Link>
-              ))}
-
-              {/* ✅ Mobile Get App Button */}
-              <Link
-                to="/get-app"
-                className="bg-yellow-400 hover:bg-yellow-300 text-black font-semibold rounded-full px-5 py-2 transition-all duration-300"
-                onClick={() => setIsOpen(false)}
-              >
-                Get App
-              </Link>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </motion.div>
-    </>
+              {item.label}
+            </Link>
+          ))}
+          <Link
+            to="/get-app"
+            onClick={() => setIsOpen(false)}
+            className="block w-full text-center bg-yellow-400 hover:bg-yellow-300 text-black font-semibold rounded-full px-5 py-2 transition-all duration-300"
+          >
+            Get App
+          </Link>
+        </div>
+      )}
+    </nav>
   );
 };
 

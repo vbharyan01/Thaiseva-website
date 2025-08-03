@@ -1,29 +1,25 @@
 import React from 'react';
-import Img1 from "../assets/Landing-Img/Group-logo.png";
+import Logo from "../assets/Landing-Img/Home/logo.png";
 import whatsapp from "../assets/Landing-Img/whatsapp-icon.png";
 import facebook from "../assets/Landing-Img/facebook.png";
 import instagram from "../assets/Landing-Img/instagram.png";
-import twitter from "../assets/Landing-Img/twitter.png";
 import AppStore from "../assets/Landing-Img/Home/app-store.png";
 import googlePay from "../assets/Landing-Img/Home/google-pay.png";
 
 const Footer = () => {
   return (
     <footer className="bg-gray-900 text-white">
-      <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
-        
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+
         {/* Brand Info */}
-        <div>
-          <div className="flex items-center space-x-3 mb-4">
-            <img src={Img1} alt="Thaiseva Logo" className="w-12 h-12" />
-            <h1 className="text-3xl font-bold">
-              Thai<span className="text-yellow-400">seva</span>
-            </h1>
+        <div className="flex flex-col items-start justify-start self-start">
+          <div className="-mt-6 sm:-mt-11">
+            <img src={Logo} alt="Thaiseva Logo" className="w-48 sm:w-60 h-auto object-contain" />
           </div>
-          <p className="text-lg mt-4">
-            <i className="bi bi-envelope-at-fill"></i> taiseva@gmail.com
+          <p className="text-lg ml-2 sm:ml-6 mt-4">
+            <i className="bi bi-envelope-at-fill"></i> thaiseva@gmail.com
           </p>
-          <p className="text-lg mt-2">
+          <p className="text-lg mt-2 ml-2 sm:ml-6">
             <i className="bi bi-phone-fill"></i> +66 7209169866
           </p>
         </div>
@@ -31,34 +27,34 @@ const Footer = () => {
         {/* Company Links */}
         <div>
           <h2 className="text-2xl font-semibold mb-6">Company</h2>
-          <ul className="space-y-4 text-lg text-gray-300">
+          <ul className="space-y-2 text-lg text-gray-300">
             <li className="hover:text-yellow-400 cursor-pointer">About</li>
             <li className="hover:text-yellow-400 cursor-pointer">Contact</li>
             <li className="hover:text-yellow-400 cursor-pointer">Services</li>
           </ul>
         </div>
 
-        {/* Contact Links */}
+        {/* Support Links */}
         <div>
           <h2 className="text-2xl font-semibold mb-6">Support</h2>
-          <ul className="space-y-4 text-lg text-gray-300">
+          <ul className="space-y-2 text-lg text-gray-300">
             <li className="hover:text-yellow-400 cursor-pointer">FAQs</li>
             <li className="hover:text-yellow-400 cursor-pointer">Help</li>
             <li className="hover:text-yellow-400 cursor-pointer">Terms & Conditions</li>
           </ul>
         </div>
 
-        {/* Social & Store Buttons */}
-        <div>
-          <h2 className="text-2xl font-semibold mb-6">Connect with us</h2>
-          <div className="flex space-x-4 mb-6">
+        {/* Social + CTA */}
+        <div className="text-center sm:text-left">
+          <div className="flex justify-center sm:justify-start space-x-4 mb-6">
             <img src={whatsapp} alt="WhatsApp" className="w-6 h-6 hover:scale-110 transition" />
-            <img src={facebook} alt="Facebook" className="w-6 h-6 hover:scale-110 transition" />
             <img src={instagram} alt="Instagram" className="w-6 h-6 hover:scale-110 transition" />
-            <img src={twitter} alt="Twitter" className="w-6 h-6 hover:scale-110 transition" />
+            <img src={facebook} alt="Facebook" className="w-6 h-6 hover:scale-110 transition" />
           </div>
-          <p className="text-lg font-semibold mb-3">Download Our App</p>
-          <div className="space-y-3">
+
+          <p className="text-lg font-semibold mb-3">Let's try out!</p>
+
+          <div className="flex flex-col items-center sm:items-start space-y-3">
             <button>
               <img src={AppStore} alt="App Store" className="w-32 hover:opacity-80 transition" />
             </button>
