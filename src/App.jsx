@@ -25,31 +25,30 @@
 
 
 
-
 import React from "react";
-import Home from "./components/Home";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import ScrollToTop from "./components/ScrollToTop"; // ✅ Import here
+
+import Home from "./components/Home";
 import About from "./pages/about/About";
 import Contact from "./pages/contact/Contact";
 import Service from "./pages/Services/service";
-import GetApp from "./components/GetApp"; 
+import GetApp from "./components/GetApp";
 
 const App = () => {
   return (
-    <>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/service" element={<Service />} />
-          <Route path="/get-app" element={<GetApp />} />
-          <Route path="*" element={<h1>Page Not Found</h1>} />
-        </Routes>
-      </BrowserRouter>
-    </>
+    <BrowserRouter>
+      <ScrollToTop />  {/* ✅ Add this line just inside BrowserRouter */}
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/service" element={<Service />} />
+        <Route path="/get-app" element={<GetApp />} />
+        <Route path="*" element={<h1>Page Not Found</h1>} />
+      </Routes>
+    </BrowserRouter>
   );
 };
 
 export default App;
-

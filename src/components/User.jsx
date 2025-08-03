@@ -3,6 +3,7 @@ import Users from "../assets/Landing-Img/users.png";
 import FeedbackImg from "../assets/Landing-Img/Preview/feedback.png";
 
 
+
 const faqData = [
   {
     question:
@@ -78,7 +79,7 @@ const User = () => {
       {/* Testimonials - You can leave these as-is */}
 
       {/* FAQ Section */}
-      <div className="text-center mt-28 mb-10">
+      <div id="faq" className="text-center mt-28 mb-10">
         <h2 className="text-3xl md:text-4xl font-semibold text-black relative inline-block">
           <span style={{ color: "rgba(255, 159, 43, 1)" }}>FREQUENTLY </span>
           ASKED QUESTION

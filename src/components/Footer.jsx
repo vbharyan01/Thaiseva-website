@@ -5,6 +5,8 @@ import facebook from "../assets/Landing-Img/facebook.png";
 import instagram from "../assets/Landing-Img/instagram.png";
 import AppStore from "../assets/Landing-Img/Home/app-store.png";
 import googlePay from "../assets/Landing-Img/Home/google-pay.png";
+import { Link } from "react-router-dom";
+
 
 const Footer = () => {
   return (
@@ -28,22 +30,46 @@ const Footer = () => {
         <div>
           <h2 className="text-2xl font-semibold mb-6">Company</h2>
           <ul className="space-y-2 text-lg text-gray-300">
-            <li className="hover:text-yellow-400 cursor-pointer">About</li>
-            <li className="hover:text-yellow-400 cursor-pointer">Contact</li>
-            <li className="hover:text-yellow-400 cursor-pointer">Services</li>
+            <li>
+              <Link to="/about" className="hover:text-yellow-400 cursor-pointer">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="hover:text-yellow-400 cursor-pointer">
+                Contact
+              </Link>
+            </li>
+            <li>
+              <Link to="/service" className="hover:text-yellow-400 cursor-pointer">
+                Services
+              </Link>
+            </li>
           </ul>
         </div>
+
 
         {/* Support Links */}
         <div>
           <h2 className="text-2xl font-semibold mb-6">Support</h2>
           <ul className="space-y-2 text-lg text-gray-300">
-            <li className="hover:text-yellow-400 cursor-pointer">FAQs</li>
-            <li className="hover:text-yellow-400 cursor-pointer">Help</li>
-            <li className="hover:text-yellow-400 cursor-pointer">Terms & Conditions</li>
+            <li>
+              <Link to="/#faq" className="hover:text-yellow-400 cursor-pointer">
+                FAQs
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="hover:text-yellow-400 cursor-pointer">
+                Help
+              </Link>
+            </li>
+            <li>
+              <Link to="/service" className="hover:text-yellow-400 cursor-pointer">
+                Terms & Conditions
+              </Link>
+            </li>
           </ul>
         </div>
-
         {/* Social + CTA */}
         <div className="text-center sm:text-left">
           <div className="flex justify-center sm:justify-start space-x-4 mb-6">
